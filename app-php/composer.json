@@ -1,0 +1,17 @@
+{
+    "name": "fedora/php",
+    "autoload": {
+        "psr-4": {
+            "Fedora\\Php\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ahmedalimouhamed",
+            "email": "zerzif.bouchaib@gmail.com"
+        }
+    ],
+    "require": {
+        "php-amqplib/php-amqplib": "^3.7"
+    }
+}

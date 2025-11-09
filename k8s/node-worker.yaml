@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: node-worker
+  namespace: microdemo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: node-worker
+  template:
+    metadata:
+      labels:
+        app: node-worker
+    spec: 
+      containers:
+        - name: node-worker
+          image: node-worker:1.0
+          env: 
+            - name: RABBIT_HOST
+              value: rabbitmq-service

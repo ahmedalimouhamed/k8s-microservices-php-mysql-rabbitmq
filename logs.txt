@@ -1,0 +1,4 @@
+Worker waiting for messages...
+Processing task:  Tache_1
+Processing task:  Tache_2
+Processing task:  Tache_3
